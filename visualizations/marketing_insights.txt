@@ -1,0 +1,37 @@
+IMovie Marketing Insights - December 2025
+(Based on data analysis up to November 2025)
+================================================================================
+
+1. TOP PERFORMING CATEGORIES
+--------------------------------------------------------------------------------
+   1. Action/Sci-Fi: 10,153,083 views (24.1% of total)
+   2. Comedy: 9,976,513 views (23.7% of total)
+   3. Romance: 8,695,769 views (20.7% of total)
+
+2. LANGUAGE MARKET ANALYSIS
+--------------------------------------------------------------------------------
+   - Hindi: 7,687,151 views (18.3% of total)
+   - Tamil: 5,112,800 views (12.1% of total)
+   - Chinese: 5,066,063 views (12.0% of total)
+
+3. CONTENT QUALITY METRICS
+--------------------------------------------------------------------------------
+   - Films with rating >= 4.5: 147 (33.2%)
+   - Platform average rating: 4.22/10
+   - Median rating: 4.20/10
+
+4. RECENT VIEWING PATTERNS (LAST 3 MONTHS)
+--------------------------------------------------------------------------------
+   - 2025-11: 377,990 total views
+
+5. NOVEMBER 2025 INSIGHTS
+--------------------------------------------------------------------------------
+   - Total views in November: 377,990
+   - Number of films viewed: 5
+   - Most popular category: Romance
+
+6. STRATEGIC OPPORTUNITIES FOR DECEMBER 2025
+--------------------------------------------------------------------------------
+   - Underrepresented category: Horror
+   - Current content volume: 58 films
+   - Opportunity for expansion and differentiation
